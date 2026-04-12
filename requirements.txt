@@ -1,0 +1,7 @@
+transformers
+pymupdf
+torch
+huggingface_hub
+# docling
+pillow
+pypdf
