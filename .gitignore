@@ -2,6 +2,7 @@ temp/
 doc/
 models/
 pictures/
+output/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -219,3 +220,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Copyrighted reference document (not redistributed)
+WPA3 Specification v3.5.pdf
